@@ -1,0 +1,17 @@
+# Local secrets written by `elevenlabs onboard` — never committed
+/.env
+
+# Liste d'inclusion : tout est ignoré sauf ce qui est explicitement publié
+/*
+!/.gitignore
+!/README.md
+!/.github/
+!/modern_python_tooling_pycon_senegambia_2026.pdf
+!/demo_project/
+
+# Caches et environnements (recréés par uv)
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ty_cache/

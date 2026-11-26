@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environnements & outils (recréés par `uv sync`)
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ty_cache/
+
+# uv — le lockfile EST versionné, jamais le dossier .venv
+# uv.lock : commit
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
